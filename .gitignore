@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+*.csv
+*.xlsx
+*.parquet
+.idea/
+.vscode/
+*.DS_Store
